@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estacionamento - Tela Inicial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Bem-vindo ao Estacionamento</h1>
+
+        <!-- Formulário de Login -->
+        <form id="loginForm" class="form-box">
+            <h2>Login</h2>
+
+            <label for="usuario">Usuário</label>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+        <!-- Formulário de Cadastro -->
+        <form id="cadastroForm" class="form-box">
+            <h2>Cadastro</h2>
+
+            <label for="novoUsuario">Usuário</label>
+            <input type="text" id="novoUsuario" name="novoUsuario" required>
+
+            <label for="novaSenha">Senha</label>
+            <input type="password" id="novaSenha" name="novaSenha" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" name="telefone">
+
+            <label for="placa">Placa</label>
+            <input type="text" id="placa" name="placa">
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+    <script>
+    // 🔹 Login
+    document.getElementById("loginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+
+      const res = await fetch("/login", { method: "POST", body: formData });
+      const data = await res.json();
+
+      if (data.sucesso) {
+        if (data.admin) {
+          alert("✅ Login de administrador realizado!");
+          // futuramente redirecionar para tela de admin
+        } else {
+          alert("✅ Login de usuário realizado!");
+          // futuramente redirecionar para tela de usuário
+        }
+      } else {
+        alert("⚠️ Usuário ou senha inválidos!");
+      }
+    });
+
+    // 🔹 Cadastro
+    document.getElementById("cadastroForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+
+      const res = await fetch("/cadastro", { method: "POST", body: formData });
+      const data = await res.json();
+
+      if (data.sucesso) {
+        alert("✅ Cadastro realizado com sucesso!");
+        e.target.reset();
+      } else {
+        alert("⚠️ Erro ao cadastrar usuário!");
+      }
+    });
+    </script>
+</body>
+</html>

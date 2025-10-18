@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "conexaoDB", "conexaoDB\conexaoDB.csproj", "{A52F2E31-9413-44DD-BFE8-C987F3FB8A39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp2", "..\ConsoleApp2\ConsoleApp2\ConsoleApp2.csproj", "{671455F7-8414-E200-78EC-C9C02456B286}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A52F2E31-9413-44DD-BFE8-C987F3FB8A39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A52F2E31-9413-44DD-BFE8-C987F3FB8A39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A52F2E31-9413-44DD-BFE8-C987F3FB8A39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A52F2E31-9413-44DD-BFE8-C987F3FB8A39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{671455F7-8414-E200-78EC-C9C02456B286}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{671455F7-8414-E200-78EC-C9C02456B286}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{671455F7-8414-E200-78EC-C9C02456B286}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{671455F7-8414-E200-78EC-C9C02456B286}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD54CC32-172B-4F97-9C75-0080E9728318}
+	EndGlobalSection
+EndGlobal
